@@ -67,3 +67,6 @@
   .gallery__image--ice, .gallery__image--tape { grid-row: span 2; }
   .gallery__image--street { grid-column: span 2; }
 }
+@media (width >= 1024px) {
+  .header, .footer { min-block-size: 768px; }
+}
