@@ -2,4 +2,17 @@
 
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  color: var(--text-color);
+  background: var(--page-bg) var(--page-image) center / cover fixed;
+  font-family: 'IBM Plex mono', monospace;
+  font-size: 18px;
+  line-height: 1.3;
 }
+
+.header, .footer { position: relative; min-block-size: 668px; block-size: 100vh; padding: 10px; }
+.header { display: grid; grid-template-rows: 1fr min-content 1fr; }
+.hero-title { color: var(--heading-color); font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem); line-height: .825; font-weight: 700; text-shadow: 4px 4px 0 var(--accent-color); }
+.header__description { align-self: center; font-weight: 700; }
+.title-decor { color: var(--decor-text); background: var(--accent-color); }
+.footer { display: grid; place-items: center; }
+.footer .hero-title { text-shadow: 2px 2px 0 var(--accent-color); }
