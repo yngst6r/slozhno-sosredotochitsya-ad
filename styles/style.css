@@ -28,3 +28,17 @@
 .header__theme-menu-button_active { border-color: currentColor; pointer-events: none; }
 .header__theme-menu-button:focus { outline: none; }
 .header__theme-menu-button:focus-visible { border-block-end-color: currentColor; }
+.content { display: grid; gap: 50px; padding: 40px 10px; }
+.section { display: grid; gap: 20px; }
+.section__title { color: var(--section-color); font-size: inherit; }
+.section__articles { display: grid; gap: 20px; }
+.article { display: grid; gap: 10px; }
+.article__title { font-size: inherit; }
+.article__subtitle { font-size: inherit; font-weight: 400; }
+.article a { text-decoration: none; text-shadow: 2px 2px var(--accent-color); }
+.article a:hover { border-block-end: 1px solid currentColor; }
+.article a:focus { outline: none; }
+.article a:focus-visible { outline: 1px solid currentColor; }
+.gallery { display: grid; gap: 10px; }
+.gallery__title { font-size: inherit; }
+.gallery__image { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
