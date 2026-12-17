@@ -5,6 +5,16 @@
 */
 
 :root.theme-dark {
+  --page-bg: #000028;
+  --page-image: url('../images/cover-image-dark.png');
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --heading-color: #db00ff;
+  --section-color: #ff0070;
+  --decor-text: #000028;
+  --menu-color: #ff0070;
+  --menu-hover: #ff007066;
+  --rec-display: flex;
   /* сохраните этот селектор в приведённом виде.
     Так стили написанные ниже будут иметь больший вес,
     чем стили в медиазапросе предпочтений пользователя
