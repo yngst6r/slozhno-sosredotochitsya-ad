@@ -42,3 +42,21 @@
 .gallery { display: grid; gap: 10px; }
 .gallery__title { font-size: inherit; }
 .gallery__image { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
+@media (width >= 768px) {
+  .header, .footer { min-block-size: 1024px; padding: 20px; }
+  .decorated-zone::before { inset-block-start: 20px; inset-inline-end: 20px; }
+  .decorated-zone::after { inset-block-end: 20px; inset-inline-start: 20px; }
+  .header__rec { inset-block-start: 20px; inset-inline-end: 29px; }
+  .hero-title { font-size: clamp(7.5rem, .5625rem + 14.4531vw, 9.8125rem); }
+  .header > .hero-title { margin-inline-start: -20px; }
+  .header__description { justify-self: end; inline-size: 50%; }
+  .content { padding: 60px 20px; gap: 80px; }
+  .section { grid-template-columns: 1fr 2fr; }
+  .section--reasons { grid-template-columns: 1fr; }
+  .section--reasons > .section__title { max-inline-size: 30%; }
+  .gallery { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .gallery__title { grid-column: 1 / -1; }
+  .gallery__image--sunset { grid-column: span 2; }
+  .gallery__image--ice, .gallery__image--tape { grid-row: span 2; }
+  .gallery__image--street { grid-column: span 2; }
+}
