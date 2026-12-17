@@ -42,6 +42,13 @@
 .gallery { display: grid; gap: 10px; }
 .gallery__title { font-size: inherit; }
 .gallery__image { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
+@media (width >= 1024px) {
+  .header, .footer { min-block-size: 768px; }
+  .header .header__theme-menu { justify-self: center; align-self: start; }
+  .header__theme-menu-list { flex-direction: row; }
+  .section:not(.section--reasons) { grid-template-columns: 1fr 2.06fr; }
+  .section--reasons > .section__articles { grid-template-columns: repeat(3, 1fr); align-items: start; }
+}
 @media (width >= 768px) {
   .header, .footer { min-block-size: 1024px; padding: 20px; }
   .decorated-zone::before { inset-block-start: 20px; inset-inline-end: 20px; }
